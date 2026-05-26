@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    padding:30px;
+    color:white;
+}
+
+/* MENU */
+
+a{
+    text-decoration:none;
+    color:white;
+}
+
+body > a{
+    background:rgba(255,255,255,.08);
+    padding:12px 20px;
+    border-radius:12px;
+    display:inline-block;
+    margin:5px;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.1);
+}
+
+body>a:hover{
+    transform:translateY(-3px);
+    background:#3b82f6;
+}
+
+/* TITULOS */
+
+h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+/* FORM */
+
+form{
+    width:100%;
+    max-width:550px;
+    margin:auto;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    border-radius:25px;
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.4);
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+label{
+    font-size:14px;
+}
+
+input,
+select{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:rgba(255,255,255,.15);
+    color:white;
+    font-size:15px;
+}
+
+input::placeholder{
+    color:#ddd;
+}
+
+select option{
+    color:black;
+}
+
+/* BOTÕES */
+
+input[type=submit]{
+    background:linear-gradient(
+    45deg,
+    #2563eb,
+    #3b82f6
+    );
+
+    cursor:pointer;
+    font-weight:bold;
+    transition:.4s;
+}
+
+input[type=submit]:hover{
+    transform:scale(1.04);
+}
+
+/* LOGIN E CADASTRO */
+
+p{
+    text-align:center;
+    margin-top:20px;
+}
+
+p a{
+    color:#60a5fa;
+}
+
+/* MENSAGENS */
+
+.box{
+    width:700px;
+    max-width:95%;
+    margin:auto;
+    margin-top:30px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.4);
+}
+
+.box p{
+    text-align:left;
+    margin:10px 0;
+}
+
+/* CARD DEPENDENTE */
+
+.box form{
+    max-width:100%;
+    margin-top:25px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+}
+
+/* SUCESSO */
+
+.sucesso{
+    width:500px;
+    margin:20px auto;
+    text-align:center;
+    background:#16a34a;
+    padding:15px;
+    border-radius:12px;
+}
+
+.erro{
+    width:500px;
+    margin:20px auto;
+    text-align:center;
+    background:#dc2626;
+    padding:15px;
+    border-radius:12px;
+}
+
+hr{
+    border:none;
+    height:1px;
+    background:rgba(255,255,255,.2);
+    margin:20px 0;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:700px){
+
+body{
+padding:15px;
+}
+
+body>a{
+display:block;
+text-align:center;
+}
+
+h2{
+font-size:24px;
+}
+
+form{
+padding:20px;
+}
+
+}

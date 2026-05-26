@@ -4,23 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Dados do Funcionário</title>
-
-    <style>
-
-        body{
-            font-family: Arial;
-        }
-
-        .box{
-            width: 600px;
-            margin: auto;
-            margin-top: 30px;
-            border: 1px solid #000;
-            padding: 20px;
-            border-radius: 10px;
-        }
-
-    </style>
+<link rel="stylesheet" href="style.css">
 
 </head>
 
